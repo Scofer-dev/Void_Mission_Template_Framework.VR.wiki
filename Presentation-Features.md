@@ -42,7 +42,7 @@ The function has 1 parameter:
 	["Fire for Effect"] spawn VMF_fnc_widescreen;
 
 # Fade Effect
-A slightly modified version of [BIS_fnc_fadeEffect](https://community.bistudio.com/wiki/BIS_fnc_fadeEffect) to make it compatible with things like VMF_fnc_showSubtitles and the base game [titleText](https://community.bistudio.com/wiki/titleText) command. Should be spawned locally to each player that should see it. Note that once it has faded in it will remain until another function call fades it out again.
+A slightly modified version of [BIS_fnc_fadeEffect](https://community.bistudio.com/wiki/BIS_fnc_fadeEffect) to make it compatible with things like [VMF_fnc_showSubtitles](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/wiki/Presentation-Features#subtitles) and the base game [titleText](https://community.bistudio.com/wiki/titleText) command. Should be spawned locally to each player that should see it. Note that once it has faded in it will remain until another function call fades it out again.
 
 Can be used to good effect in the Event System [VMF_fnc_missionUpdate](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/wiki/Event-System#configuration) function.
 
