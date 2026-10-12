@@ -25,6 +25,11 @@ Doing either of these flips the following three values which you can use to auto
 * **VMF_safeStartEnabled** to _false_
 * **VMF_disableArsenal** to _true_
 
+When Safe Start is disabled the notification in the bottom left will turn red then fade out.
+
+<img width="229" height="41" alt="Capture" src="https://github.com/user-attachments/assets/5724cb31-db4b-4b31-a773-f668c4dae923" />
+
+
 # Removing Safe Start
 If you don't want the Safe Start system in your mission it can be removed by deleting the following lines from [initPlayerServer.sqf](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/blob/main/initPlayerServer.sqf):
 
