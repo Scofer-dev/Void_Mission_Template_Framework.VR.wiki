@@ -14,11 +14,11 @@ Executing this function on the server does nothing.
 `[[subtitleDetails1],[subtitleDetails2], ...] spawn VMF_fnc_subtitles;`
 
 ## Parameters 
-subtitleDetailN (Array) has 3 parameters:
+subtitleDetailN: Array - Each array has the following parameters:
 
-0. Speaker (String)
-1. Text (String)
-2. Timing (Number)
+* Speaker: String - The subtitles title
+* Text: String - The subtitle text
+* Timing: Number - When the subtitle will be played
 
 # Examples
 Play subtitles on local machine:
