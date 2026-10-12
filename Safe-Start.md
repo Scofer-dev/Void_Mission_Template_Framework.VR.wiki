@@ -34,4 +34,6 @@ Optionally you can also remove the following lines from [initPlayerLocal.sqf](ht
 
 <img width="347" height="146" alt="image" src="https://github.com/user-attachments/assets/94178a63-5ac6-442c-9177-7ddf9933e1bb" />
 
+# Extra
+While Safe Start is active players can also be given access to the [Safe Safe Arsenal](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/wiki/Safe-Start-Arsenal)
 
