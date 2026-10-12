@@ -14,10 +14,10 @@ A Mission Framework used by the Void Gaming Arma 3 group
 * [Vehicle Spawner](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/wiki/Vehicle-Spawner)
 
 ## Utility Features
-* Vehicle Cleanup
 * Automatic Player Paradrop
 * Automatic Crate Paradrop
 * Add ACRE Radio
+* Vehicle Cleanup
 * Zeus Hint
 
 ## [Presentation Features](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/wiki/Presentation-Features)
