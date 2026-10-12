@@ -21,6 +21,6 @@ The first is via the **Mission Start** Zeus module. It can be found in the **Voi
 The second way is by calling the function [VMF_fnc_missionStart](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/blob/main/adminMenu/fnc_missionStart.sqf) directly.
 
 Doing either of these flips the following three values which you can use to automate things in your mission:
-* **VMF_missionLive** to **true**
-* **VMF_safeStartEnabled** to **false**
-* **VMF_disableArsenal** to **true**
+* **VMF_missionLive** to _true_
+* **VMF_safeStartEnabled** to _false_
+* **VMF_disableArsenal** to _true_
