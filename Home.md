@@ -20,8 +20,8 @@ A Mission Framework used by the Void Gaming Arma 3 group
 * Add ACRE Radio
 * Zeus Hint
 
-## Presentation Features
-* Subtitles
-* Widescreen
-* Fade Effects
-* Battlefield Sounds
+## [Presentation Features](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/wiki/Presentation-Features)
+* [Battlefield Sounds](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/wiki/Presentation-Features#battlefield-sounds)
+* [Subtitles](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/wiki/Presentation-Features#subtitles)
+* [Widescreen](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/wiki/Presentation-Features#widescreen)
+* [Fade Effects](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/wiki/Presentation-Features#fade-effect)
