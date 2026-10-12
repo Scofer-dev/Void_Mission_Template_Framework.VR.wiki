@@ -12,7 +12,7 @@ By default this is then be read and passed to the function at mission start.
 
 There are various ways to get the classnames of equipment, personally I get it from the ACE Arsenal by pressing Ctrl+C after clicking on the equipment I want, then pasting it into the relevant array.
 
-All equipment classnames must be in "quotation marks" and comma separated, which can be tedious if you have a lot of equipment. I Personally use Visual Studio Code which allows you to edit multiple lines easily. Hold Shift+Alt then click and drag along the start of each line. Enter the first mark, hit end on your keyboard, enter the second mark, then add a comma. Finally, remove the comma from the final line item.
+All equipment classnames must be in "quotation marks" and comma separated, which can be tedious if you have a lot of classnames. Many programs such as Visual Studio Code and Notepad++ allow you to easily edit multiple lines at once. Hold Shift+Alt then click and drag along the start of each line. Enter the first mark, hit end on your keyboard, enter the second mark, then add a comma. Finally, remove the comma from the final line item.
 
 <img width="210" height="177" alt="Recording 2026-10-12 at 13 17 02" src="https://github.com/user-attachments/assets/b654becc-0cd9-4b89-bfdf-05b074432ecd" />
 
