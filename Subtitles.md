@@ -1,14 +1,26 @@
-# Introduction
-Various features have been added to the framework that focus on presentation to improve the cinematic and ambiance of a mission.
+# [VMF_fnc_subtitles](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/blob/main/custom/fnc_subtitles.sqf)
+Displays the given subtitles at the correctly defined moments. Each array added to the parameters represents one subtitle.
 
+This is a custom alternative to the base Arma 3 [BIS_fnc_EXP_camp_playSubtitles](https://community.bistudio.com/wiki/BIS_fnc_EXP_camp_playSubtitles) that puts the subtitles at the top of the screen instead of the bottom where it sometimes overlaps with the DUI radar.
 
+## Execution & Locality
+The function should be executed using either _spawn_ for local execution, or _remoteExec_ for individual remote or global execution.
 
-# Subtitles
-Displays custom subtitles at the top of the screen for players. Should be spawned and formatted the same way as [BIS_fnc_EXP_camp_playSubtitles](https://community.bistudio.com/wiki/BIS_fnc_EXP_camp_playSubtitles) with as many subtitles as needed for a sequence.
+Executing this function on the server does nothing.
 
-Can be used to good effect in the Event System [VMF_fnc_missionUpdate](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/wiki/Event-System#configuration) function.
+# Syntax
+`[[subtitleDetails1],[subtitleDetails2], ...] spawn VMF_fnc_subtitles;`
 
-## Example
+## Parameters 
+subtitleDetailN (Array) has 3 parameters:
+
+0. Speaker (String)
+1. Text (String)
+2. Timing (Number)
+
+# Examples
+Play subtitles on whichever machine spawns the function:
+
 	[
 		["ION HQ", "Knight Flight, clear for take-off",0],
 		["Knight 1-1", "Howdy folks. Welcome to Knight Flight. Please keep your hands and feet inside the aircraft and remain seated at all times. We hope you have a pleasant flight today.",6],
@@ -16,5 +28,16 @@ Can be used to good effect in the Event System [VMF_fnc_missionUpdate](https://g
 		["Knight 1-1", "30 seconds to touchdown",45],
 		["Knight 1-1", "10 seconds",65],
 		["Knight 1-1", "Touchdown. Thank you for flying ION Airlines.",75]
-	] spawn BIS_fnc_EXP_camp_playSubtitles;
+	] spawn VMF_fnc_subtitles;
+
+Play subtitles for all clients:
+
+	[
+		["ION HQ", "Knight Flight, clear for take-off",0],
+		["Knight 1-1", "Howdy folks. Welcome to Knight Flight. Please keep your hands and feet inside the aircraft and remain seated at all times. We hope you have a pleasant flight today.",6],
+		["Knight 1-1", "The local military has already got the enemy boxed in, but they're poorly trained. You better do this right and secure those hostages before the bloodbath starts.",25],
+		["Knight 1-1", "30 seconds to touchdown",45],
+		["Knight 1-1", "10 seconds",65],
+		["Knight 1-1", "Touchdown. Thank you for flying ION Airlines.",75]
+	] remoteExec ["VMF_fnc_subtitles",[0,-2] select isDedicated];
 
