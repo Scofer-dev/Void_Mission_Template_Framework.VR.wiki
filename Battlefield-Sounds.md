@@ -14,9 +14,9 @@ Executing this function on the server does nothing.
 
 ## Parameters
 
-* enableFirefightSounds (Bool) - Adds base game distant firefight sounds to the array of playable sounds
-* enableExplosionSound (Bool) - Adds base game distant explosion sounds to the array of playable sounds
-* enableAircraftSounds (Bool) - Adds base game distant aircraft sounds to the array of playable sounds
+* enableFirefightSounds: Bool - (Optional, default true) - Allows playing of distant firefight sounds
+* enableExplosionSound: Bool - (Optional, default true) - Allows playing of distant explosion sounds
+* enableAircraftSounds: Bool - (Optional, default true) - Allows playing of distant aircraft sound
 
 # Example
 The framework mission template executes the function by default in [initPlayerLocal.sqf](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/blob/main/initPlayerLocal.sqf), which executes it for each player individually.
