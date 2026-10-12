@@ -27,9 +27,11 @@ Doing either of these flips the following three values which you can use to auto
 
 # Removing Safe Start
 If you don't want the Safe Start system in your mission it can be removed by deleting the following lines from [initPlayerServer.sqf](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/blob/main/initPlayerServer.sqf):
-<img width="476" height="68" alt="image" src="https://github.com/user-attachments/assets/d7e42a8e-178b-4635-abe4-2d388ec4d6cd" />
+
+<img width="527" height="66" alt="image" src="https://github.com/user-attachments/assets/c0404dc9-670e-4982-83f4-a54aa691a0e5" />
 
 Optionally you can also remove the following lines from [initPlayerLocal.sqf](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/blob/main/initPlayerLocal.sqf) to remove the Mission Start Zeus module:
-<img width="281" height="146" alt="image" src="https://github.com/user-attachments/assets/e182a9f0-5ffa-49aa-bdeb-da27f17f0fd0" />
+
+<img width="347" height="146" alt="image" src="https://github.com/user-attachments/assets/94178a63-5ac6-442c-9177-7ddf9933e1bb" />
 
 
