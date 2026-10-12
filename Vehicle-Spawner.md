@@ -33,7 +33,7 @@ Once this has been done the vehicle pool can be defined with the following param
 5. Delete Vehicle (Bool) - Optional, defaults to true - Deletes the template vehicles once they have been saved
 
 ### Examples
-Define vehicles synchronised to object playerVehicles with minimum parameters:
+Define vehicles synchronised to object playerVehicles with minimum parameters, vehicles will be saved to "VehiclePool":
 
 `[playerVehicles] call VMF_fnc_defineVehicles`
 
