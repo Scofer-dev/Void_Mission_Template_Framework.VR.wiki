@@ -20,8 +20,8 @@ A Mission Framework used by the Void Gaming Arma 3 group
 * [Vehicle Cleanup](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/wiki/Vehicle-Cleanup)
 * [Zeus Hint](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/wiki/Zeus-Hint)
 
-## [Presentation Features](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/wiki/Presentation-Features)
-* [Battlefield Sounds](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/wiki/Presentation-Features#battlefield-sounds)
-* [Subtitles](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/wiki/Presentation-Features#subtitles)
-* [Widescreen](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/wiki/Presentation-Features#widescreen)
-* [Fade Effects](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/wiki/Presentation-Features#fade-effect)
+## Presentation Features
+* [Battlefield Sounds](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/wiki/Battlefield-Sounds)
+* [Subtitles](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/wiki/Subtitles)
+* [Widescreen](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/wiki/Widescreen)
+* [Fade Effects](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/wiki/Fade-Effects)
