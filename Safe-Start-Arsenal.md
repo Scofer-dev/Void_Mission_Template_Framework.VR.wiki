@@ -10,6 +10,23 @@ All the function needs is an array of classnames, however this can be a rather l
 
 By default this is then be read and passed to the function at mission start.
 
+## Advanced Configuration
+The Arsenal is added per player, but with the default setup of [arsenalArrays.sqf](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/blob/main/arsenalArrays.sqf) all players will have the same items available (not including items specific players start with that others don't). However, as it is per player you can have checks in the file to check things about the player, such as what uniform they have or anything else, and change what equipment they get based on that.
+
+An example from a previously run WW2 mission is shown below, where players got different helmets and uniforms available to them depending on what uniform they start with:
+
+<img width="333" height="760" alt="image" src="https://github.com/user-attachments/assets/6ee83a2c-faa0-45a2-86f5-5f4c41919cc8" />
+
+
+
+
+
+
+
+
+
+
+
 # Usage during mission
 If the Safe Start Arsenal has been configured then players can access it while Safe Start is active via the ACE Self-Interaction system.
 
