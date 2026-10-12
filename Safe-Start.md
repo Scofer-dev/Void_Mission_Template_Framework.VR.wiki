@@ -6,6 +6,21 @@ While this is active players also have access to their limited Personal Arsenal 
 # Configuration
 Safe Start is activated in [initPlayerServer.sqf](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/blob/main/initPlayerServer.sqf). It's JIP compatible, checking if Safe Start has been disabled before enabling it for a player.
 
-You know Safe Start is active if you see this in the bottom left corner:
+
+# Usage during mission
+You know Safe Start is active if you see this in the bottom left corner after loading into the mission:
 
 <img width="229" height="41" alt="Capture" src="https://github.com/user-attachments/assets/34287d39-f753-4dbb-b5f0-38235b6130ed" />
+
+## Disabling Safe Start
+
+There are two ways to disable Safe Start during the mission.
+
+The first is via the **Mission Start** Zeus module. It can be found in the **Void Mission Framework** module category in Zeus. You simply place the module, enter a hint message, and hit ok.
+
+The second way is by calling the function [VMF_fnc_missionStart](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/blob/main/adminMenu/fnc_missionStart.sqf) directly.
+
+Doing either of these flips the following three values which you can use to automate things in your mission:
+* **VMF_missionLive** to **true**
+* **VMF_safeStartEnabled** to **false**
+* **VMF_disableArsenal** to **true**
