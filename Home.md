@@ -16,9 +16,9 @@ A Mission Framework used by the Void Gaming Arma 3 group
 ## Utility Features
 * Automatic Player Paradrop
 * Automatic Crate Paradrop
-* [Add ACRE Radio](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/wiki/General-Utility-Features#add-acre-radio)
-* [Vehicle Cleanup](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/wiki/General-Utility-Features#vehicle-cleanup)
-* [Zeus Hint](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/wiki/General-Utility-Features#zeus-hint)
+* [Add ACRE Radio](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/wiki/Add-ACRE-Radio)
+* [Vehicle Cleanup](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/wiki/Vehicle-Cleanup)
+* [Zeus Hint](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/wiki/Zeus-Hint)
 
 ## [Presentation Features](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/wiki/Presentation-Features)
 * [Battlefield Sounds](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/wiki/Presentation-Features#battlefield-sounds)
