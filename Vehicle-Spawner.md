@@ -80,7 +80,7 @@ Players can interact with the vehicleSpawner object to spawn vehicles from "Vehi
 		vehicleSpawnPos
 	] call VMF_fnc_vehicleSpawner;
 
-Group leaderscan interact with the vehicleSpawner object to spawn vehicles from "VehiclePool", they can choose where the vehicles spawn:
+Group leaders can interact with the vehicleSpawner object to spawn vehicles from "damagedPlayerTanks", they can choose where the vehicles spawn:
 
 
 	[
