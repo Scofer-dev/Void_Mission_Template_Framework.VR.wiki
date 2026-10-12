@@ -6,7 +6,7 @@ This is a custom alternative to the base Arma 3 [BIS_fnc_EXP_camp_playSubtitles]
 ## Execution & Locality
 The function should be executed using either _**spawn**_ for local execution, or _**remoteExec**_ for individual remote or global execution.
 
-Using _**call**_ is not recommended in most cases as otherwise any code after it won't execute until the subtitles are complete
+Using _**call**_ is not recommended in most cases as otherwise any code after it won't execute until the subtitles are complete.
 
 Executing this function on the server does nothing.
 
