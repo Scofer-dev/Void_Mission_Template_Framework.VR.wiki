@@ -28,6 +28,7 @@ It can be executed locally to individual players, or remoteExecuted globally.
 
 # Removing Group BFT
 If you don't want Group BFT in your mission it can be removed by deleting the following lines from [initPlayerLocal.sqf](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/blob/main/initPlayerLocal.sqf):
+
 <img width="819" height="111" alt="image" src="https://github.com/user-attachments/assets/3b7b6562-8949-4f8f-a86a-042209b26a27" />
 
 
