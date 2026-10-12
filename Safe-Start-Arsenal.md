@@ -1,0 +1,23 @@
+# Introduction
+The Safe Start Arsenal allows players to alter their loadout to suit their preferences. The Arsenal is limited, only allowing them to use equipment defined by the mission maker.
+
+Players will always have access to the equipment they start with, additional equipment can be added with an array of equipment classnames passed to the function.
+
+# Configuration
+Personal Arsenal is activated in [initPlayerLocal.sqf](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/blob/main/initPlayerLocal.sqf) and is JIP compatible, 
+
+All the function needs is an array of classnames, however this can be a rather large list, so an organisational file called [arsenalArrays.sqf](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/blob/main/arsenalArrays.sqf) has been provided where a mission maker can add all the equipment they want players to have access to.
+
+By default this is then be read and passed to the function at mission start.
+
+# Usage during mission
+If the Safe Start Arsenal has been configured then players can access it while Safe Start is active via the ACE Self-Interaction system.
+
+You know Safe Start is active if you see this in the bottom left corner after loading into the mission:
+
+<img width="229" height="41" alt="Capture" src="https://github.com/user-attachments/assets/34287d39-f753-4dbb-b5f0-38235b6130ed" />
+
+# Disabling Safe Start Arsenal
+If you don't want the Safe Start Arsenal in your mission it can be removed by deleting the following lines from [initPlayerLocal.sqf](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/blob/main/initPlayerLocal.sqf)
+
+<img width="566" height="43" alt="image" src="https://github.com/user-attachments/assets/85850e79-e00c-4877-8f3e-255515514d51" />
