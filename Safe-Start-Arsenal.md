@@ -10,22 +10,18 @@ All the function needs is an array of classnames, however this can be a rather l
 
 By default this is then be read and passed to the function at mission start.
 
+There are various ways to get the classnames of equipment, personally I get it from the ACE Arsenal by pressing Ctrl+C after clicking on the equipment I want, then pasting it into the relevant array.
+
+All equipment classnames must be in "quotation marks" and comma separated, which can be tedious if you have a lot of equipment. I Personally use Visual Studio Code which allows you to edit multiple lines easily. Hold Shift+Alt then click and drag along the start of each line. Enter the first mark, hit end on your keyboard, enter the second mark, then add a comma. Finally, remove the comma from the final line item.
+
+<img width="210" height="177" alt="Recording 2026-10-12 at 13 17 02" src="https://github.com/user-attachments/assets/b654becc-0cd9-4b89-bfdf-05b074432ecd" />
+
 ## Advanced Configuration
 The Arsenal is added per player, but with the default setup of [arsenalArrays.sqf](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/blob/main/arsenalArrays.sqf) all players will have the same items available (not including items specific players start with that others don't). However, as it is per player you can have checks in the file to check things about the player, such as what uniform they have or anything else, and change what equipment they get based on that.
 
 An example from a previously run WW2 mission is shown below, where players got different helmets and uniforms available to them depending on what uniform they start with:
 
 <img width="333" height="760" alt="image" src="https://github.com/user-attachments/assets/6ee83a2c-faa0-45a2-86f5-5f4c41919cc8" />
-
-
-
-
-
-
-
-
-
-
 
 # Usage during mission
 If the Safe Start Arsenal has been configured then players can access it while Safe Start is active via the ACE Self-Interaction system.
