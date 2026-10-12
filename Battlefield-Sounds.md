@@ -1,20 +1,28 @@
-The function [VMF_fnc_battlefieldSounds](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/blob/main/custom/fnc_battlefieldSounds.sqf) starts a loop that randomly plays distant battlefield sounds for players during the mission.
+# [VMF_fnc_battlefieldSounds](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/blob/main/custom/fnc_battlefieldSounds.sqf)
+Plays distant battlefield sound for players during the mission.
 
-This should be spawned locally to players and is called in [initPlayerLocal.sqf](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/blob/main/initPlayerLocal.sqf) by default.
+# Execution & Locality
+The function should be executed using either _**spawn**_ for local execution, or _**remoteExec**_ for individual remote or global execution.
 
-# Parameters
-The function has 3 parameters to determine what kinds of sounds are played.
+Using _**call**_ is not recommended as the function is an infinite loop, and therefore any code after it won't be executed.
 
-0. Enable Distant Firefight Sounds (Bool)
-1. Enable Distant Explosion Sounds (Bool)
-2. Enable Distant Aircraft Sounds (Bool)
+Executing this function on the server does nothing.
+
+# Syntax
+
+`[enableFirefightSounds,enableExplosionSound,enableAircraftSounds] spawn VMF_fnc_battlefieldSounds;`
+
+## Parameters
+
+0. enableFirefightSounds (Bool) - Adds base game distant firefight sounds to the array of playable sounds
+1. enableExplosionSound (Bool) - Adds base game distant explosion sounds to the array of playable sounds
+2. enableAircraftSounds (Bool) - Adds base game distant aircraft sounds to the array of playable sounds
 
 # Example
-Enable distant firefight and explosion sounds, but not distant aircraft sounds.
+The framework mission template executes the function by default in [initPlayerLocal.sqf](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/blob/main/initPlayerLocal.sqf), which executes it for each player individually.
 
 	[
 		true,
 		true,
 		false
 	] spawn VMF_fnc_battlefieldSounds;
-
