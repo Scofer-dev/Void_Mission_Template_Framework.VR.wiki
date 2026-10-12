@@ -4,7 +4,9 @@ Displays the given subtitles at the correctly defined moments. Each array added 
 This is a custom alternative to the base Arma 3 [BIS_fnc_EXP_camp_playSubtitles](https://community.bistudio.com/wiki/BIS_fnc_EXP_camp_playSubtitles) that puts the subtitles at the top of the screen instead of the bottom where it sometimes overlaps with the DUI radar.
 
 ## Execution & Locality
-The function should be executed using either _spawn_ for local execution, or _remoteExec_ for individual remote or global execution.
+The function should be executed using either _**spawn**_ for local execution, or _**remoteExec**_ for individual remote or global execution.
+
+Using _**call**_ is not recommended in most cases as otherwise any code after it won't execute until the subtitles are complete
 
 Executing this function on the server does nothing.
 
