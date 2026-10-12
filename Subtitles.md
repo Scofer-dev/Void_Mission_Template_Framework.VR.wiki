@@ -21,7 +21,7 @@ subtitleDetailN (Array) has 3 parameters:
 2. Timing (Number)
 
 # Examples
-Play subtitles on whichever machine spawns the function:
+Play subtitles on local machine:
 
 	[
 		["ION HQ", "Knight Flight, clear for take-off",0],
