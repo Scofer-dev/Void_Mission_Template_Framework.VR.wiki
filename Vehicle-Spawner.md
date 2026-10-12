@@ -37,7 +37,7 @@ Define vehicles synchronised to object playerVehicles with minimum parameters, v
 
 `[playerVehicles] call VMF_fnc_defineVehicles`
 
-Define vehicles synchronised to object playerVehicles with custom parameters:
+Define vehicles synchronised to object playerVehicles to a pool called "damagedPlayerTanks", the vehicles will have their thermal sights disabled, and spawn with 50% damage, the template vehicles also won't be deleted:
 
 	[
 		playerVehicles,
