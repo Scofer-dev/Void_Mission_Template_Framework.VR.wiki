@@ -6,7 +6,7 @@ A Mission Framework used by the Void Gaming Arma 3 group
 
 ## Main Features
 * [Safe Start](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/wiki/Safe-Start)
-* Personal Arsenal
+* [Personal Arsenal](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/wiki/Safe-Start-Arsenal)
 * ACE Medical Notification
 * Group BFT
 * Team BFT
