@@ -1,21 +1,25 @@
-# Introduction
-The Team BFT system adds markers that show the approximate positions of players in your groups.
+# [VMF_fnc_teamMarkers](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/blob/main/bftTeam/fnc_teamMarkers.sqf)
+Initialises the Team BFT system.
 
-The markers will change colour depending on what [team](https://community.bistudio.com/wiki/assignTeam) the player is assigned to.
+The Team BFT shows the position of members of other units in the same group as the player.
 
-# Configuration
-Group BFT is activated in [initPlayerLocal.sqf](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/blob/main/initPlayerLocal.sqf). It's JIP compatible.
+Position markers change colour depending on what [team](https://community.bistudio.com/wiki/assignTeam) the player is assigned to.
 
-The function has 1 parameters:
+# Execution & Locality
+The function can be called using _**call**_, _**spawn**_, or _**remoteExec**_.
 
-0. Update Delay (Number)
+The function is **local** to each player, and should be executed individually by each player that needs the system.
 
-# Usage during mission
-You know Team BFT is active if you look on the map and see markers showing the position of players in your group.
+In the mission template Team BFT is activated in [initPlayerLocal.sqf](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/blob/main/initPlayerLocal.sqf). It's JIP compatible.
 
-This will run for the entire mission unless disabled.
+# Syntax
 
-## Disabling Team BFT
+`[updateDelay] spawn VMF_fnc_teamMarkers;`
+
+## Parameters
+* updateDelay: Number (Optional, default 3) - Time between marker updates in seconds.
+
+# Disabling Team BFT
 Team BFT can be disabled mid-mission if so desired by calling the function [VMF_fnc_disableTeamMarkers](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/blob/main/bftTeam/fnc_disableTeamMarkers.sqf).
 
 It can be executed locally to individual players, or remoteExecuted globally.
