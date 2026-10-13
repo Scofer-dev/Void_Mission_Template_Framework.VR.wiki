@@ -1,7 +1,20 @@
-The function [VMF_fnc_deleteVehicle](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/blob/main/custom/fnc_deleteVehicle.sqf) is a simple function that deletes a vehicle and all its crew. The main intention is for use in vehicle waypoints to delete the vehicle when all waypoints are complete, and as such requires the group leader to be passed to it.
+# [VMF_fnc_deleteVehicle](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/blob/main/custom/fnc_deleteVehicle.sqf)
+A quick cleanup function to delete a vehicle and its crew.
 
-# Parameters
-This function has 1 parameter, and should ideally be executed where the vehicle is local.
+
+
+# Execution & Locality
+This function can be called using _**call**_, _**spawn**_, or _**remoteExec**_.
+
+Ideally the function should be executed where the vehicle is local.
+
+# Syntax
+[groupLeader] call VMF_fnc_deleteVehicle
+
+## Parameters
+* groupLeader: Object - The group leader of the vehicle to be deleted.
+
+The main intention is for use in vehicle waypoints to delete the vehicle when all waypoints are complete, and as such requires the group leader to be passed to it.
 
 # Examples
 Delete vehicle commanded by unit with the variable name tankCommander
