@@ -5,7 +5,7 @@ Group markers will also display the callsign of the group, and will update if th
 
 The position for a groups marker is determined by calculating the [centroid](https://en.wikipedia.org/wiki/Centroid) of its members; the central position of all positions.
 
-The [marker type](https://community.bistudio.com/wiki/Arma_3:_CfgMarkers) will change depending on what kind of vehicle the group leader is in, for example, if the leader is in a tank, it will use an Armor marker.
+The [marker type](https://community.bistudio.com/wiki/Arma_3:_CfgMarkers) will change depending on what kind of vehicle the group leader is in, for example, if the leader is in a tank, it will use an Armour marker.
 
 # Configuration
 Group BFT is activated in [initPlayerLocal.sqf](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/blob/main/initPlayerLocal.sqf). It's JIP compatible.
