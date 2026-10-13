@@ -8,7 +8,7 @@ The position for a groups marker is determined by calculating the [centroid](htt
 The [marker type](https://community.bistudio.com/wiki/Arma_3:_CfgMarkers) will change depending on what kind of vehicle the group leader is in, for example, if the leader is in a tank, it will use an Armour marker.
 
 # Execution & Locality
-This function can be called using _**call**_, _**spawn**_, or _**remoteExec**_.
+This function can be executed using _**call**_, _**spawn**_, or _**remoteExec**_.
 
 The function is **local** to each player, and should be executed individually by each player that needs the system.
 
