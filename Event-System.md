@@ -1,5 +1,3 @@
-# Introduction
-
 This system allows a mission maker to code custom made events then easily activate them with Zeus.
 
 # Configuration
