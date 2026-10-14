@@ -1,5 +1,5 @@
 # [VMF_fnc_playerParadrop](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/blob/main/custom/fnc_playerParadrop.sqf)
-The Automatic Crate Paradrop system allows a mission maker to have a pre-made crate of equipment paradropped to a location of their choice.
+This system allows a mission maker to have a pre-made crate of equipment paradropped to a location of their choice.
 
 # Execution & Locality
 The function can be executed using _**call**_, _**spawn**_, or _**remoteExec**_.
