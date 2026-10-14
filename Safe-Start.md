@@ -15,10 +15,10 @@ The function is **local** to each player, and should be executed individually by
 In the mission template Safe Start is activated in [initPlayerServer.sqf](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/blob/main/initPlayerServer.sqf). It's JIP compatible.
 
 # Syntax
-`[playerUnit] remoteExec ["VMF_fnc_safeStartInit",_playerUnit];`
+`[] remoteExec ["VMF_fnc_safeStartInit",_playerUnit];`
 
 ## Parameters
-* playerUnit: Object - (Default objNull) - The player that should have Safe Start enabled
+* N/A
 
 # Disabling Safe Start
 
