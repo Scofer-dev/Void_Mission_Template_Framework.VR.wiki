@@ -25,7 +25,7 @@ Events can be called by Zeus using the **Call Custom Event** module under the **
 # Examples
 Some pre-made events for player respawn waves, disabling safe start, completing the mission and failing the mission are provided in [initServer.sqf](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/blob/main/initServer.sqf).
 
-To simplify things I make use of a customisable function called [VMF_fnc_missionUpdate](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/blob/main/eventSystem/fnc_missionUpdate.sqf). There you can see how I set up each event with its own client and server code execution.
+To simplify things I make use of an editable function called [VMF_fnc_missionUpdate](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/blob/main/eventSystem/fnc_missionUpdate.sqf). There you can see how I set up each event with its own client and server code execution.
 
 Note that you don't have to use the event system itself, but you can still use and call [VMF_fnc_missionUpdate](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/blob/main/eventSystem/fnc_missionUpdate.sqf) directly using triggers or whatever other system you want to use, it can simply act as a centralised place for all your custom code.
 
