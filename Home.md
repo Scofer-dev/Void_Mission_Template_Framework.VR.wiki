@@ -14,8 +14,8 @@ A Mission Framework used by the Void Gaming Arma 3 group
 * [Vehicle Spawner](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/wiki/Vehicle-Spawner)
 
 ## Utility Features
-* Automatic Player Paradrop
-* Automatic Crate Paradrop
+* [Automatic Player Paradrop](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/wiki/Automatic-Player-Paradrop)
+* [Automatic Crate Paradrop](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/wiki/Automatic-Crate-Paradrop)
 * [Add ACRE Radio](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/wiki/Add-ACRE-Radio)
 * [Vehicle Cleanup](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/wiki/Vehicle-Cleanup)
 * [Zeus Hint](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/wiki/Zeus-Hint)
