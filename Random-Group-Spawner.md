@@ -109,13 +109,13 @@ Defines vehicles synchronised to object opforTransport to a pool called "OPFOR T
 **Note**: While AI can be spawned as sides that they don't start as (for example spawning a CSAT unit as BLUFOR) this can cause unintended behaviour such as AI technically on the same side shooting at each other. To mitigate this it's recommended to define units that are the same side you intend to spawn them as.
 
 # [defineRGS.sqf](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/blob/main/defineRGS.sqf)
-To centralise defining multiple pools of groups and vehicles and making it easier the mission template files makes use of defineRGS.sqf
+To centralise defining multiple pools of groups and vehicles and making it easier the mission template files makes use of defineRGS.sqf which is executed via [initServer.sqf](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/blob/main/initServer.sqf).
 
 In the file multiple arrays are provided for entering equipment classnames which are then passed to the define functions. These arrays can be set to [] if you don't want that equipment slot randomised.
 
 Arrays with different variable names can be used for different define functions, so different pools of groups/vehicles have different randomised loadouts.
 
-# Spawned Groups/Vehicles
+# Spawning Groups/Vehicles
 Groups and Vehicles can be spawned in Zeus by making use of the **Spawn Group** and **Spawn Vehicle** modules under the *Random Group Spawner** category.
 
 When placed the Zeus can choose which pre-defined pool of Groups or Vehicles to spawn from, and which side to spawn them as.
@@ -123,4 +123,18 @@ When placed the Zeus can choose which pre-defined pool of Groups or Vehicles to 
 **Note**: While AI can be spawned as sides that they don't start as (for example spawning a CSAT unit as BLUFOR) this can cause unintended behaviour such as AI technically on the same side shooting at each other. To mitigate this it's recommended to define units that are the same side you intend to spawn them as.
 
 <img width="660" height="206" alt="image" src="https://github.com/user-attachments/assets/95e0b742-dfef-4691-86f1-8ec107df85fa" />
+
+# Removing Random Group Spawner
+If you don't want to use the Random Group Spawner it can be disabled by removing the following line from [initServer.sqf](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/blob/main/initServer.sqf): 
+
+<img width="214" height="29" alt="image" src="https://github.com/user-attachments/assets/d8430454-908d-4bad-b62a-81c5875f207d" />
+
+Optionally, you can also removing the following lines from [initPlayerLocal.sqf] to remove the Spawn Group and Spawn Vehicle Zeus modules:
+
+<img width="531" height="347" alt="image" src="https://github.com/user-attachments/assets/eb20e67c-1235-4834-9f54-adcd6aaf1a1a" />
+
+Within the template mission the example setup should also be deleted:
+
+<img width="1169" height="760" alt="image" src="https://github.com/user-attachments/assets/bf88da64-082f-476f-a42c-073729cf1ce4" />
+
 
