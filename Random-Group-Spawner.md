@@ -1,1 +1,107 @@
-The Random Group Spawner
+This system allows a mission maker to save custom made units/vehicles and spawn them as Zeus using a module, with the ability to spawn random groups/vehicles, and randomise the loadouts of units.
+
+# [RGS_fnc_defineGroup](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/blob/main/randomGroupSpawner/fnc_defineGroup.sqf)
+Saves groups synchronised to a passed object to a pool of groups that can be spawned from.
+
+The following information about units in the groups is saved:
+* Loadout
+* Rank
+* Face
+* [Skills](https://community.bistudio.com/wiki/Arma_3:_AI_Skill)
+
+## Execution & Locality
+This function can be executed using _**call**_, _**spawn**_, or _**remoteExec**_.
+
+The function **must** be executed on the **server**.
+
+In the mission template the function is executed in [defineRGS.sqf](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/blob/main/defineRGS.sqf) via [initServer.sqf](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/blob/main/initServer.sqf).
+
+## Syntax
+`[syncObject,poolName(s),deleteGroups,unitInit,helmets,facewear,uniforms,vests,vackpacks] call RGS_fnc_defineGroup;`
+
+### Parameters
+* syncObject: Object - The object groups to be saved are synchronised to
+* poolName(s): String/Array of Strings - The name(s) of pools groups will be saved to.
+* deleteGroups: Bool (Optional, default true) - Deletes the template groups once they're saved
+* unitInit: Code (Optional, default {}) - Code executed on each unit when it spawns. Refer to unit with _**_unit**_
+* helmets: Array of Strings (Optional, default []) - Helmets that units can randomly be given
+* facewear: Array of Strings (Optional, default []) - Facewear that unit can randomly be given
+* uniforms: Array of Strings (Optional, default []) - Uniforms that unit can randomly be given
+* vests: Array of Strings (Optional, default []) - Vests of vest that units can randomly be given
+* backpacks: Array of Strings (Optional, default []) - Backpacks that units can randomly be given, units without a backpack originally don't get one
+
+## Examples
+Defines groups synchronised to object opforSquads to a pool called "OPFOR Squads" with minimum parameters:
+`[opforSquads,"OPFOR Squads"] call RGS_fnc_defineGroup;
+
+Defines groups synchronised to object opforTeams to a pool called "OPFOR Teams", units will have 50% damage on spawn, and their loadouts will be randomised with the passed equipment:
+
+	[
+		opforTeams,["OPFOR Teams"],
+		true,
+		{_unit setDamage 0.5},
+		["H_Bandanna_camo","H_Booniehat_khk","H_Hat_grey"],
+		["G_Balaclava_Halloween_01","G_Bandanna_RedFlame1","G_Sport_BlackWhite"],
+		["U_C_Journalist","U_Rangemaster","U_I_G_Story_Protagonist_F"],
+		["V_HarnessOGL_brn","V_TacVest_brn","V_PlateCarrier1_blk"],
+		["B_TacticalPack_mcamo","B_FieldPack_ocamo","B_AssaultPack_dgtl"]
+	] call RGS_fnc_defineGroup;
+
+
+
+# [RGS_fnc_defineVehicle](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/blob/main/randomGroupSpawner/fnc_defineVehicle.sqf)
+Saves vehicles synchronised to a passed object to a pool of vehicles that can be spawned from.
+
+The following information about vehicles is saved:
+* Textures
+* Components
+* Pylons
+* Crew & Passengers
+
+If a vehicle is empty it will spawn with its default crew.
+
+The following information about units in vehicles is saved:
+* Loadout
+* Rank
+* Face
+* [Skills](https://community.bistudio.com/wiki/Arma_3:_AI_Skill)
+
+## Execution & Locality
+This function can be executed using _**call**_, _**spawn**_, or _**remoteExec**_.
+
+The function **must** be executed on the **server**.
+
+In the mission template the function is executed in [defineRGS.sqf](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/blob/main/defineRGS.sqf) via [initServer.sqf](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/blob/main/initServer.sqf).
+
+## Syntax
+`[syncObject,poolName(s),deleteGroups,unitInit,vehicleInit,helmets,facewear,uniforms,vests,vackpacks] call RGS_fnc_defineVehicle;`
+
+### Parameters
+* syncObject: Object - The object groups to be saved are synchronised to
+* poolName(s): String/Array of Strings - The name(s) of pools groups will be saved to.
+* deleteGroups: Bool (Optional, default true) - Deletes the template groups once they're saved
+* unitInit: Code (Optional, default {}) - Code executed on each unit when it spawns. Refer to unit with _**_unit**_
+* vehicleInit: Code (Optional, default {}) - Code executed on each vehicle when it spawns. Refer to vehicle with _**_vehicle**_
+* helmets: Array of Strings (Optional, default []) - Helmets that units can randomly be given
+* facewear: Array of Strings (Optional, default []) - Facewear that unit can randomly be given
+* uniforms: Array of Strings (Optional, default []) - Uniforms that unit can randomly be given
+* vests: Array of Strings (Optional, default []) - Vests of vest that units can randomly be given
+* backpacks: Array of Strings (Optional, default []) - Backpacks that units can randomly be given, units without a backpack originally don't get one
+
+## Examples
+Defines vehicles synchronised to object opforCars to a pool called "OPFOR Cars" with minimum parameters:
+`[opforCars,"OPFOR Cars"] call RGS_fnc_defineVehicle;
+
+Defines vehicles synchronised to object opforTransport to a pool called "OPFOR Transports", units will have 50% damage on spawn, vehicles will have 50% fuel on spawn, and units loadouts will be randomised with the passed equipment:
+
+	[
+		opforTeams,["OPFOR Teams"],
+		true,
+		{_unit setDamage 0.5},
+		{_vehicle setFuel 0.5},
+		["H_Bandanna_camo","H_Booniehat_khk","H_Hat_grey"],
+		["G_Balaclava_Halloween_01","G_Bandanna_RedFlame1","G_Sport_BlackWhite"],
+		["U_C_Journalist","U_Rangemaster","U_I_G_Story_Protagonist_F"],
+		["V_HarnessOGL_brn","V_TacVest_brn","V_PlateCarrier1_blk"],
+		["B_TacticalPack_mcamo","B_FieldPack_ocamo","B_AssaultPack_dgtl"]
+	] call RGS_fnc_defineGroup;
