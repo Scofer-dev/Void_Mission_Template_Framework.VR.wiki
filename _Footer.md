@@ -1,2 +1,1 @@
-Void Mission Framework
-Made by: Scofer, Solskii, Nillers
+Void Mission Framework made by: Scofer, Solskii, Nillers
