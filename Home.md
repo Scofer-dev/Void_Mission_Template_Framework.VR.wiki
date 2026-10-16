@@ -15,7 +15,6 @@ View wiki pages for individual features for information about using (or removing
 * [Safe Start](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/wiki/Safe-Start)
 * [Safe Start Arsenal](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/wiki/Safe-Start-Arsenal)
 * [Team BFT](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/wiki/Team-BFT)
-* [Vehicle Spawner](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/wiki/Vehicle-Spawner)
 
 ## Utility Features
 * [Add ACRE Radio](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/wiki/Add-ACRE-Radio)
@@ -23,6 +22,7 @@ View wiki pages for individual features for information about using (or removing
 * [Automatic Crate Paradrop](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/wiki/Automatic-Crate-Paradrop)
 * [Random Group Spawner](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/wiki/Random-Group-Spawner)
 * [Vehicle Cleanup](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/wiki/Vehicle-Cleanup)
+* [Vehicle Spawner](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/wiki/Vehicle-Spawner)
 * [Zeus Hint](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/wiki/Zeus-Hint)
 
 ## Presentation Features
