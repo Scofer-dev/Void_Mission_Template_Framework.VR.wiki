@@ -47,7 +47,7 @@ Defines groups synchronised to object opforTeams to a pool called "OPFOR Teams",
 		["B_TacticalPack_mcamo","B_FieldPack_ocamo","B_AssaultPack_dgtl"]
 	] call RGS_fnc_defineGroup;
 
-
+**Note**: While AI can be spawned as sides that they don't start as (for example spawning a CSAT unit as BLUFOR) this can cause unintended behaviour such as AI technically on the same side shooting at each other. To mitigate this it's recommended to define units that are the same side you intend to spawn them as.
 
 # [RGS_fnc_defineVehicle](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/blob/main/randomGroupSpawner/fnc_defineVehicle.sqf)
 Saves vehicles synchronised to a passed object to a pool of vehicles that can be spawned from.
@@ -105,3 +105,22 @@ Defines vehicles synchronised to object opforTransport to a pool called "OPFOR T
 		["V_HarnessOGL_brn","V_TacVest_brn","V_PlateCarrier1_blk"],
 		["B_TacticalPack_mcamo","B_FieldPack_ocamo","B_AssaultPack_dgtl"]
 	] call RGS_fnc_defineGroup;
+
+**Note**: While AI can be spawned as sides that they don't start as (for example spawning a CSAT unit as BLUFOR) this can cause unintended behaviour such as AI technically on the same side shooting at each other. To mitigate this it's recommended to define units that are the same side you intend to spawn them as.
+
+# [defineRGS.sqf](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/blob/main/defineRGS.sqf)
+To centralise defining multiple pools of groups and vehicles and making it easier the mission template files makes use of defineRGS.sqf
+
+In the file multiple arrays are provided for entering equipment classnames which are then passed to the define functions. These arrays can be set to [] if you don't want that equipment slot randomised.
+
+Arrays with different variable names can be used for different define functions, so different pools of groups/vehicles have different randomised loadouts.
+
+# Spawned Groups/Vehicles
+Groups and Vehicles can be spawned in Zeus by making use of the **Spawn Group** and **Spawn Vehicle** modules under the *Random Group Spawner** category.
+
+When placed the Zeus can choose which pre-defined pool of Groups or Vehicles to spawn from, and which side to spawn them as.
+
+**Note**: While AI can be spawned as sides that they don't start as (for example spawning a CSAT unit as BLUFOR) this can cause unintended behaviour such as AI technically on the same side shooting at each other. To mitigate this it's recommended to define units that are the same side you intend to spawn them as.
+
+<img width="660" height="206" alt="image" src="https://github.com/user-attachments/assets/95e0b742-dfef-4691-86f1-8ec107df85fa" />
+
