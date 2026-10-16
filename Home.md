@@ -4,7 +4,7 @@ A Mission Framework used by the Void Gaming Arma 3 group
 
 By default the majority of features are enabled in the template mission. All features can be disabled.
 
-View wiki pages for individual features for information about using them.
+View wiki pages for individual features for information about using (or removing) them.
 
 <img width="250" height="250" alt="void_white_logo" src="https://github.com/user-attachments/assets/9faea1d8-4033-44b2-a3e7-b3c2f10b061a" />
 
