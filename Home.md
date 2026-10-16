@@ -20,6 +20,7 @@ View wiki pages for individual features for information about using (or removing
 * [Add ACRE Radio](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/wiki/Add-ACRE-Radio)
 * [Automatic Player Paradrop](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/wiki/Automatic-Player-Paradrop)
 * [Automatic Crate Paradrop](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/wiki/Automatic-Crate-Paradrop)
+* [Inventory Swap](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/wiki/Inventory-Swap)
 * [Random Group Spawner](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/wiki/Random-Group-Spawner)
 * [Vehicle Cleanup](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/wiki/Vehicle-Cleanup)
 * [Vehicle Spawner](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/wiki/Vehicle-Spawner)
