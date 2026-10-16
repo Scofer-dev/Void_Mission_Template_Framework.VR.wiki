@@ -1,1 +1,1 @@
-Void Mission Framework made by: Scofer, Solskii, Nillers
+Void Mission Framework made by: Scofer, Solskii, Nillers for Void Gaming Arma 3 group
