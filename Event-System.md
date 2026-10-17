@@ -54,7 +54,3 @@ In [VMF_fnc_missionUpdate](https://github.com/Scofer-dev/Void_Mission_Template_F
 If you do not wish to use the event system then all of the pre-defined events in [initServer.sqf](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/blob/main/initServer.sqf) can be removed.
 
 <img width="550" height="551" alt="image" src="https://github.com/user-attachments/assets/0d3d7a34-13aa-4733-af3e-d0db481d371d" />
-
-Additionally, you can also remove the following from [initPlayerLocal.sqf](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/blob/main/initPlayerLocal.sqf) to get rid of the module, however this module won't do anything anyway if no events have been defined.
-
-<img width="333" height="145" alt="image" src="https://github.com/user-attachments/assets/f68feb90-e38b-42b9-812f-772d54703b2a" />
