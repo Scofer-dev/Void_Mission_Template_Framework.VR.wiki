@@ -21,7 +21,7 @@ At mission startup, configured inventories are saved on the server and successfu
 
 **Note:** Capturing loadouts does not apply them to players. Players keep their existing equipment until a script or Zeus requests a swap. Players joining later receive the client setup, but are not automatically given a previously applied swap.
 
-[# fnc_invSwapConfig.sqf](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/blob/main/invSwap/fnc_invSwapConfig.sqf)
+# [fnc_invSwapConfig.sqf](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/blob/main/invSwap/fnc_invSwapConfig.sqf)
 
 Defines the available kits, the player descriptions that select those kits, and the fallback role. The file runs automatically on every machine through `CfgFunctions` with `preInit = 1`.
 
