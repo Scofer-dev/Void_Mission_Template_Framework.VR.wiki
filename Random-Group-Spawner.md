@@ -16,6 +16,8 @@ The function **must** be executed on the **server**.
 
 In the mission template the function is executed in [defineRGS.sqf](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/blob/main/defineRGS.sqf) via [initServer.sqf](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/blob/main/initServer.sqf).
 
+This file also registers the Zeus modules for spawning the groups and vehicle during the mission.
+
 ## Syntax
 `[syncObject,poolName(s),deleteGroups,unitInit,helmets,facewear,uniforms,vests,vackpacks] call RGS_fnc_defineGroup;`
 
@@ -128,10 +130,6 @@ When placed the Zeus can choose which pre-defined pool of Groups or Vehicles to 
 If you don't want to use the Random Group Spawner it can be disabled by removing the following line from [initServer.sqf](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/blob/main/initServer.sqf): 
 
 <img width="214" height="29" alt="image" src="https://github.com/user-attachments/assets/d8430454-908d-4bad-b62a-81c5875f207d" />
-
-Optionally, you can also removing the following lines from [initPlayerLocal.sqf] to remove the Spawn Group and Spawn Vehicle Zeus modules:
-
-<img width="531" height="347" alt="image" src="https://github.com/user-attachments/assets/eb20e67c-1235-4834-9f54-adcd6aaf1a1a" />
 
 Within the template mission the example setup should also be deleted:
 
