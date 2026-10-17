@@ -221,8 +221,6 @@ The dropdown initially selects the player's mapped role. Zeus can choose another
 
 Selecting a different kit does not change the player's role mapping. For example, giving an AT Rifleman the Medic kit leaves AT Rifleman as their automatic selection when the dialog is opened again.
 
-ZEN is required for the module and dropdown. Scripted swaps and respawn support also work without ZEN.
-
 # Respawn Behaviour
 
 After a swap, the applied inventory is saved in `VMF_invSwapLoadout` and `VMF_LoadoutStart`. This updates the inventory used by the normal VMF respawn handler.
