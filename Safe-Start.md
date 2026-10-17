@@ -41,9 +41,6 @@ When Safe Start is disabled the notification in the bottom left will turn red th
 # Removing Safe Start
 If you don't want the Safe Start system in your mission it can be removed by deleting the following lines from [initPlayerServer.sqf](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/blob/main/initPlayerServer.sqf):
 
-<img width="527" height="66" alt="image" src="https://github.com/user-attachments/assets/c0404dc9-670e-4982-83f4-a54aa691a0e5" />
+<img width="537" height="71" alt="image" src="https://github.com/user-attachments/assets/4aa6a4fd-e685-4e66-afdf-f4e32a94d25e" />
 
-Optionally you can also remove the following lines from [initPlayerLocal.sqf](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/blob/main/initPlayerLocal.sqf) to remove the Mission Start Zeus module:
-
-<img width="347" height="146" alt="image" src="https://github.com/user-attachments/assets/94178a63-5ac6-442c-9177-7ddf9933e1bb" />
 
