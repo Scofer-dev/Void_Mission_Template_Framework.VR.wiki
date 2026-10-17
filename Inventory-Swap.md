@@ -9,9 +9,9 @@ Template units can be deleted after their inventories are saved. Applying a swap
 3. Disable **Player** and **Playable** on these template units.
 4. Give each template a unique variable name, such as `kit_rifleman` or `kit_medic`.
 5. Synchronise the template units to `invSwapLogic`.
-6. Configure the kits and player role mappings in `invSwap/fnc_invSwapConfig.sqf`.
+6. Configure the kits and player role mappings in [invSwap/fnc_invSwapConfig.sqf](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/blob/main/invSwap/fnc_invSwapConfig.sqf).
 
-The framework already includes the following activation line in `initServer.sqf`:
+The framework already includes the following activation line in [initServer.sqf](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/blob/main/initServer.sqf):
 
 ```sqf
 [missionNamespace getVariable ["invSwapLogic", objNull]] call VMF_fnc_invSwapCapture;
@@ -101,7 +101,7 @@ this setVariable ["VMF_invSwapRole", "medic", true];
 
 The override takes priority over the role description and fallback. Set it to `""` to return to automatic description matching.
 
-# VMF_fnc_invSwapCapture
+# [fnc_invSwapCapture.sqf](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/blob/main/invSwap/fnc_invSwapCapture.sqf)
 
 Saves configured inventories to the server cache and optionally deletes their template units. It also enables the client respawn support and Zeus module.
 
@@ -111,7 +111,7 @@ The cache stores inventory data for the current mission session.
 
 ## Execution & Locality
 
-The function **must** execute on the **server**, after Eden objects have initialized. The template calls it from `initServer.sqf`.
+The function **must** execute on the **server**, after Eden objects have initialized. The template calls it from [initServer.sqf](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/blob/main/initServer.sqf).
 
 Repeated calls after a completed capture return without recapturing the inventories.
 
@@ -146,7 +146,7 @@ Save inventories and keep the templates:
 
 Boolean - `true` when the capture pass completes or has already completed; `false` when rejected or missing required setup. A completed pass can still contain failed kits. Missing templates, playable templates and invalid inventories are reported using `BIS_fnc_error`.
 
-# VMF_fnc_invSwap
+# [fnc_invSwap.sqf](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/blob/main/invSwap/fnc_invSwap.sqf)
 
 Applies a configured loadout to a connected, living player. The player can be identified by their unit object or a quoted Steam UID.
 
@@ -231,9 +231,9 @@ The invSwap respawn handler carries the saved kit and any `VMF_invSwapRole` over
 
 # Supporting Functions
 
-These functions support capture, role matching, the Zeus dialog and local application. Most mission scripts should apply kits through `VMF_fnc_invSwap`.
+These functions support capture, role matching, the Zeus dialog and local application. Most mission scripts should apply kits through [VMF_fnc_invSwap](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/blob/main/invSwap/fnc_invSwap.sqf).
 
-## VMF_fnc_invSwapRole
+## [fnc_invSwapRole.sqf](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/blob/main/invSwap/fnc_invSwapRole.sqf)
 
 Resolves a player's role key without changing their equipment. Can be called on any machine.
 
@@ -243,7 +243,7 @@ private _role = [playerUnit] call VMF_fnc_invSwapRole;
 
 Resolution order is the unit's `VMF_invSwapRole` override, a matching description in `VMF_invSwapRoles`, then `VMF_invSwapDefaultRole`.
 
-## VMF_fnc_invSwapLoadout
+## [fnc_invSwapLoadout.sqf](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/blob/main/invSwap/fnc_invSwapLoadout.sqf)
 
 Returns `[loadout, roleKey]` without applying the inventory. Call on the server when using the captured cache or named templates.
 
@@ -254,7 +254,7 @@ _resolved params ["_loadout", "_role"];
 
 It checks the captured inventory first, then the configured array or live named template. On failure, the loadout is `[]` and an error is reported.
 
-## VMF_fnc_invSwapLocal
+## [fnc_invSwapLocal.sqf](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/blob/main/invSwap/fnc_invSwapLocal.sqf)
 
 Applies a complete inventory on the machine that owns the unit and updates the saved respawn inventory. Remote calls must originate from the server.
 
@@ -263,13 +263,13 @@ Applies a complete inventory on the machine that owns the unit and updates the s
 [playerUnit, _loadout, "medic"] remoteExecCall ["VMF_fnc_invSwapLocal", playerUnit];
 ```
 
-This function receives an inventory array, rather than looking up a kit from its role key. Use `VMF_fnc_invSwap` for normal configured-kit requests.
+This function receives an inventory array, rather than looking up a kit from its role key. Use [VMF_fnc_invSwap](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/blob/main/invSwap/fnc_invSwap.sqf) for normal configured-kit requests.
 
-## VMF_fnc_invSwapInit
+## [fnc_invSwapInit.sqf](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/blob/main/invSwap/fnc_invSwapInit.sqf)
 
-Initializes each player client's respawn support and registers the Zeus module when ZEN is available. The server dispatches it automatically through `VMF_fnc_invSwapCapture`, including for clients joining later. Duplicate initialization is guarded against.
+Initializes each player client's respawn support and registers the Zeus module when ZEN is available. The server dispatches it automatically through [VMF_fnc_invSwapCapture](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/blob/main/invSwap/fnc_invSwapCapture.sqf), including for clients joining later. Duplicate initialization is guarded against.
 
-## VMF_fnc_invSwapDialog
+## [fnc_invSwapDialog.sqf](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/blob/main/invSwap/fnc_invSwapDialog.sqf)
 
 Opens the loadout selection dialog on a Zeus client with ZEN. Normally called by the Zeus module.
 
@@ -279,7 +279,7 @@ Opens the loadout selection dialog on a Zeus client with ZEN. Normally called by
 
 # Disabling invSwap
 
-Remove the following line from `initServer.sqf` before starting the mission:
+Remove the following line from [initServer.sqf](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/blob/main/initServer.sqf) before starting the mission:
 
 ```sqf
 [missionNamespace getVariable ["invSwapLogic", objNull]] call VMF_fnc_invSwapCapture;
