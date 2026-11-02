@@ -6,7 +6,7 @@ By default the majority of features are enabled in the template mission. All fea
 
 View wiki pages for individual features for information about using (or removing) them.
 
-An explanation for various types of files found in the template can be found [here]()
+An explanation for various types of files found in the template can be found [here](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/wiki/Mission-Template-Files).
 
 <img width="250" height="250" alt="void_white_logo" src="https://github.com/user-attachments/assets/9faea1d8-4033-44b2-a3e7-b3c2f10b061a" />
 
