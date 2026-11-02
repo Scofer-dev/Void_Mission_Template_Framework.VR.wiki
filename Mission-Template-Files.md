@@ -14,6 +14,11 @@ Within the template this file defines numerous things:
 
 For the average person the only things that will need changing in here are the maximum player numbers, mission name, and custom endings.
 
+# briefing.sqf
+This file sets the briefing that each player in the mission.
+
+Within the template a number of sections have been laid out detailing what kind of information should be provided, however sections can be added or removed depending on the mission.
+
 # Event Scripts
 
 Several files can be found in the mission template that automatically execute code when the mission starts. These files are known as [event scripts](https://community.bistudio.com/wiki/Event_Scripts), and are a base part of Arma 3, running when certain events happen during the mission.
