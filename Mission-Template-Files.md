@@ -17,7 +17,7 @@ For the average person the only things that will need changing in here are the m
 # briefing.sqf
 This file sets the briefing that each player in the mission.
 
-Within the template a number of sections have been laid out detailing what kind of information should be provided, however sections can be added or removed depending on the mission:
+Within the template a number of sections and subsections have been laid out detailing what kind of information should be provided. The briefing can be altered however you wish depending on the mission:
 * Situation - Provides an outline of what's going on, what's happened before the mission started, and any other relevant background information.
 * Mission - A summary of the objectives the players are expected to complete.
 * Execution - An outline of what direction and information the overall commander of the mission may give.
