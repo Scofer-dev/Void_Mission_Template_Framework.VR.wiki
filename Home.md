@@ -31,3 +31,11 @@ View wiki pages for individual features for information about using (or removing
 * [Fade Effects](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/wiki/Fade-Effects)
 * [Subtitles](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/wiki/Subtitles)
 * [Widescreen](https://github.com/Scofer-dev/Void_Mission_Template_Framework.VR/wiki/Widescreen)
+
+## Mission Files
+* description.ext
+* briefing.sqf
+* init.sqf
+* initServer.sqf
+* initPlayerServer.sqf
+* initPlayerLocal.sqf
