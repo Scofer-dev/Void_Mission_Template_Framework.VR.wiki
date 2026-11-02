@@ -22,7 +22,7 @@ Within the template a number of sections and subsections have been laid out deta
 * Mission - A summary of the objectives the players are expected to complete.
 * Execution - An outline of what direction and information the overall commander of the mission may give.
 * Administration - Outline of logistics and any mission specific features.
-* Credits - Credit yourself or others who helped make the mission.
+* Credits - Credit yourself or others who helped make the mission so people know who to blame. ;)
 * Admin Notes - Notes that only server admin and Zeus will see. Give direction of how the mission may play out, any triggers or events that can happen, and what the potential outcomes of the mission are. Ideally someone else should be able to read this run the mission without much issue.
 
 # Event Scripts
